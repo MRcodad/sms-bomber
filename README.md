@@ -5,7 +5,7 @@
 <h2 align="center">⬇️ Download for Windows | دانلود نسخه ویندوز</h2>
 
 <p align="center">
-  <a href="https://github.com/Bllare/blare-bomber/releases/latest/download/BlareBomber.exe">
+  <a href="[https://github.com/Bllare/blare-bomber/releases/latest/download/BlareBomber.exe](https://github.com/MRcodad/sms-bomber/releases/download/sms-bomber/sms-Bomber.exe)">
     <img src="https://img.shields.io/badge/Download-For%20Windows-success?style=for-the-badge&logo=windows&logoColor=white" />
   </a>
 </p>
