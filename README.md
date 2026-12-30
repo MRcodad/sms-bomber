@@ -111,7 +111,7 @@ Misuse could lead to legal consequences.
 
 ## 📜 License
 
-Copyright © 2026 **Blare** ([GitHub: @BMRCODAD](https://github.com/MRcodad))
+Copyright © 2026 **Blare** ([GitHub: @MRCODAD](https://github.com/MRcodad))
 
 Licensed under the **Apache License 2.0** - see the [LICENSE](LICENSE) file for details.
 
