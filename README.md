@@ -111,7 +111,7 @@ Misuse could lead to legal consequences.
 
 ## 📜 License
 
-Copyright © 2026 **Blare** ([GitHub: @Bllare](https://github.com/Bllare))
+Copyright © 2026 **Blare** ([GitHub: @BMRCODAD](https://github.com/MRcodad))
 
 Licensed under the **Apache License 2.0** - see the [LICENSE](LICENSE) file for details.
 
@@ -120,7 +120,7 @@ When using, modifying, or distributing this software, you **MUST**:
 
 1. **Keep all copyright notices** intact
 2. **Include a copy** of the Apache License 2.0
-3. **Provide clear attribution** to **Blare (@Bllare)**
+3. **Provide clear attribution** to **Blare (@MRCODAD)**
 4. **State any modifications** made to the files
 5. **Include attribution** in any user interface or documentation where the software is used
 
